@@ -16,6 +16,9 @@ button,input{font-family:inherit}
 .logo{width:72vw;max-width:620px;margin:auto}
 .logo svg{width:100%;overflow:visible}
 .part{transition:transform 2.8s cubic-bezier(.16,1,.3,1),opacity 1.2s ease}
+.logo .i{transition:transform 2.8s cubic-bezier(.16,1,.3,1),opacity 1.2s ease,d 2.8s cubic-bezier(.16,1,.3,1)}
+.logo.join .i{d:path("M530 250 L650 40 L770 250")}
+.logo.exit .i{d:path("M650 250 L650 40 L650 250");transition-duration:1.2s}
 .logo.split .m{transform:translateX(-210px)}
 .logo.split .i{transform:translateX(0)}
 .logo.split .n{transform:translateX(210px)}
@@ -138,7 +141,7 @@ h1{font-size:clamp(40px,6vw,74px);margin-bottom:14px}
           <p style="margin:0 0 12px">구매자는 계약 내용이 적힌 서면을 받은 날부터 7일 이내에 청약철회할 수 있습니다. 서면 수령보다 PDF 공급이 늦게 시작된 경우 공급 시작일부터 7일 이내입니다. PDF 제공이 시작된 뒤에도 해당 기간 내 청약철회 요청을 처리합니다.</p>
           <p style="margin:0 0 12px">상품 내용이 표시·광고와 다르거나 계약과 다르게 이행된 경우, 공급받은 날부터 3개월 이내이면서 이를 알았거나 알 수 있었던 날부터 30일 이내에 청약철회할 수 있습니다.</p>
           <p style="margin:0 0 12px">유효한 청약철회 시 디지털콘텐츠를 반환할 필요는 없으며, 철회일부터 3영업일 이내에 대금을 환급합니다.</p>
-          <p>환불 문의: <a href="mailto:jack0906@naver.com" style="color:inherit;text-decoration:underline">jack0906@naver.com</a></p>
+          <p>환불 문의: <a href="mailto:jack09060@naver.com" style="color:inherit;text-decoration:underline">jack09060@naver.com</a></p>
         </section>
       
         <button class="primary" id="purchaseBtn" onclick="showCheckout()"></button>
@@ -171,14 +174,14 @@ h1{font-size:clamp(40px,6vw,74px);margin-bottom:14px}
     </div>
   </div>
 
-  <footer class="footer" style="color:#aaa;line-height:1.8">상호: 줄잽이민형 | 대표자: 이민형<br>사업자등록번호: 873-25-01924<br>사업장 주소: 인천광역시 연수구 인천타워대로 393, 104동 403호(송도동, 디에트르 송도 시그니처뷰)<br>전화: 010-2646-4594 | 이메일: jack0906@naver.com<br>© ZEVMIN. All rights reserved.</footer>
+  <footer class="footer" style="color:#aaa;line-height:1.8">상호: 줄잽이민형 | 대표자: 이민형<br>사업자등록번호: 873-25-01924<br>사업장 주소: 인천광역시 연수구 인천타워대로 393, 104동 403호(송도동, 디에트르 송도 시그니처뷰)<br>전화: 010-2646-4594 | 이메일: jack09060@naver.com<br>© ZEVMIN. All rights reserved.</footer>
 </section>
 
 <script>
 const logo = `
 <svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
   <path class="part m" d="M50 250 L170 40 L290 250 L410 40 L530 250" stroke="white" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="part i" d="M530 250 L650 40 L770 250" stroke="white" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="part i" d="M650 250 L650 40 L650 250" stroke="white" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <path class="part n" d="M770 250 L890 40 L1010 250 L1130 40" stroke="white" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>`;
 
